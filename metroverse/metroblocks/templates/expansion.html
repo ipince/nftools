@@ -1,0 +1,54 @@
+<h2>Expansions</h2>
+<b><a href={{"?" if staked_included else "?staked=1"}}>{{"Exclude " if staked_included else "Include "}} staked</a></b><br/><br/>
+This is an ordered list of which blocks will best expand your current hood. We consider two
+ways to optimize: by score and by boost. If you only optimize by score, then the list will
+most likely be topped by blocks that have a large total score. But there might be some great blocks
+with a lower total score that may add a lot to your particular neighborhood by unlocking boosts.
+<p>If you're only going to add one block, you probably
+    want to optimize by score. If you're going to add multiple blocks, then you might be better
+    off optimizing by boost.
+<p>
+<div class="row">
+    <div class="column"><h3>By Score (top 100)</h3>
+        <table>
+            <tr>
+                <th>Block</th>
+                <th>Staked?<br><small>as of {{data.last_stake_update}}</small></th>
+                <th>New Boost</th>
+                <th>New Score</th>
+                <th>Score Delta</th>
+            </tr>
+            {% for exp in data.by_score %}
+            <tr>
+                <td><a target="_blank" href="/b/{{exp.num}}">{{exp.name}}</a> (<a href={{exp.expand}}>expand!</a>)</td>
+                <td>{{exp.staked | safe}}</td>
+                <td>{{exp.boost}}%</td>
+                <td>{{exp.score}}</td>
+                <td>{{exp.delta}}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+    <div class="column"><h3>By Boost (top 100)</h3>
+        <table>
+            <tr>
+                <th>Block</th>
+                <th>Staked?<br><small>as of {{data.last_stake_update}}</small></th>
+                <th>New Boost</th>
+                <th>New Score</th>
+                <th>Score Delta</th>
+            </tr>
+            {% for exp in data.by_boost %}
+            <tr>
+                <td><a target="_blank" href="/b/{{exp.num}}">{{exp.name}}</a> (<a href={{exp.expand}}>expand!</a>)</td>
+                <td>{{exp.staked | safe}}</td>
+                <td>{{exp.boost}}%</td>
+                <td>{{exp.score}}</td>
+                <td>{{exp.delta}}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+</div>
+<p>
+</p>

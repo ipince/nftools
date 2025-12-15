@@ -1,5 +1,7 @@
 import traceback
 
+from flask import render_template
+
 from . import boost
 from . import content
 from . import util
@@ -33,7 +35,7 @@ def block(block_number):
     except Exception:
         traceback.print_exc()
         return content.with_body(
-            "Please enter a block number between 1 and 17088 (revealed blocks)", 'blocks')
+            "Please enter a block number between 1 and 20000 (revealed blocks)", 'blocks')
 
 
 def render_block(block):
@@ -70,11 +72,11 @@ def render_block(block):
 <p><b>Pathway Boost</b> (2 of same kind): {block['pathway']} {pathway_emoji}
 <p><b>Launcher</b>: {strs[0][0] if len(strs[0]) > 0 else 'None'}
 <p><b>Residential</b> (Score {block['scores']['Score: Residential']}):
-    <ul><li>{'<li>'.join(strs[0])}</ul>
-<p><b>Commercial</b> (Score {block['scores']['Score: Commercial']}):
     <ul><li>{'<li>'.join(strs[1])}</ul>
-<p><b>Industrial</b> (Score {block['scores']['Score: Industrial']}):
+<p><b>Commercial</b> (Score {block['scores']['Score: Commercial']}):
     <ul><li>{'<li>'.join(strs[2])}</ul>
+<p><b>Industrial</b> (Score {block['scores']['Score: Industrial']}):
+    <ul><li>{'<li>'.join(strs[3])}</ul>
 <p><b>Public</b>:
     <ul><li>{'<li>'.join(pubs)}</ul>
 </div>

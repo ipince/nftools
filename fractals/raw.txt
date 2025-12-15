@@ -1,0 +1,292 @@
+Modernist Home
+4.00
+90
+Surreal Home
+4.00
+90
+Large Bungalow
+6.00
+80
+Cottage Bungalow
+6.00
+80
+Modern Bungalow
+6.00
+80
+Lookout Bungalow
+6.00
+80
+Glasshouse Home
+8.00
+70
+Pond Villa
+9.00
+68
+Viewpoint Villa
+10.00
+66
+Double-Winged Villa
+11.00
+64
+Garden Villa
+12.00
+62
+Mountain Cabin Villa
+13.00
+60
+Modern Villa
+14.00
+58
+Futuristic Villa
+15.00
+56
+Barn Villa
+16.00
+54
+Palm Villa
+17.00
+52
+Mega Cottage
+18.00
+50
+V-Pillar Villa
+19.00
+48
+Cylinder Mansion
+24.00
+40
+Organic Mansion
+32.00
+30
+Winter Mega-Mansion
+40.00
+20
+Radiant Towers Small
+10.00
+40
+Woodridge Center Small
+10.00
+40
+Hoodville Towers Small
+10.00
+40
+Radiant Towers Medium
+15.00
+30
+Woodridge Center Medium
+15.00
+30
+Hoodville Towers Medium
+15.00
+30
+Radiant Towers Tall
+20.00
+20
+Woodridge Center Tall
+20.00
+20
+Hoodville Towers Tall
+20.00
+20
+
+
+Armeti
+8.20
+80
+Sports Shop
+8.40
+78
+Automobile Showroom
+10.00
+76
+Mety's
+10.20
+74
+Futurniture
+10.40
+72
+AquaMall
+12.00
+70
+CartFull Shopping Mall
+12.20
+68
+Steak'n'Buy Mall
+12.40
+66
+Metro Trade Center Small
+10.00
+40
+Metro Finance Tower Small
+10.00
+40
+Metsurance Building Small
+10.00
+40
+Metro Trade Center Medium
+15.00
+30
+Metro Finance Tower Medium
+15.00
+30
+Metsurance Building Medium
+15.00
+30
+Metro Trade Center Tall
+20.00
+20
+Metro Finance Tower Tall
+20.00
+20
+Metsurance Building Tall
+20.00
+20
+RDC Tower
+20.00
+1
+Teip's Carwash
+6.00
+70
+Metcinema
+12.00
+70
+METPOT Casino
+24.00
+45
+Metroverse Theatre
+20.00
+50
+Hotel Bonaville
+18.00
+50
+Metro Munch Restaurant
+10.00
+70
+Metro Bar
+8.00
+70
+Boomb0x Club
+10.00
+60
+Circ-o-verse
+20.00
+45
+Baseball Stadium
+32.00
+20
+Football Stadium
+48.00
+15
+Soccer Stadium
+48.00
+15
+
+
+D. W. Mifflin Paper Co.
+10.00
+80
+Ampz & Ohmz
+10.50
+78
+Chill Pills
+11.00
+76
+MOO!
+11.50
+74
+Metromobile
+12.00
+72
+MeTexMill
+12.50
+70
+Hullfire Premium Boats
+13.00
+68
+Stand Steel
+13.50
+66
+Electronic Waste
+4.00
+100
+Hunting Equipment Wholesale
+4.50
+95
+Mining and Trading Machines
+5.00
+90
+Prehistoric Fossils Warehouse
+5.50
+85
+Aquarium Wholesaler
+6.00
+80
+Virtual Reality Experience
+6.50
+75
+Luxury Goods Warehouse
+10.00
+80
+Portals
+11.00
+80
+Met-Bar Vault
+12.00
+75
+Awesome Looking Armor
+13.00
+72
+Biological Experiments
+14.00
+70
+Spaceships Maker
+15.00
+68
+MetroMaker Towers Small
+12.00
+40
+Industrial Center Small
+12.00
+40
+Metro Industrial Small
+12.00
+40
+MetroMaker Towers Medium
+18.00
+30
+Industrial Center Medium
+18.00
+30
+Metro Industrial Medium
+18.00
+30
+MetroMaker Towers Tall
+24.00
+20
+Industrial Center Tall
+24.00
+20
+Metro Industrial Tall
+24.00
+20
+Solar Farm
+32.00
+30
+Wind Farm
+24.00
+35
+Nuclear Power Plant
+36.00
+25
+Rocket Launch Site
+42.00
+20
+Crypto Mining Facility
+36.00
+30
+Grain Silo
+20.00
+60
+UnbelieVALTable
+32.00
+30

@@ -1,0 +1,17 @@
+{% extends 'header.html' %}
+
+{% set page = 'blocks' %}
+
+{% block body %}
+<h1>{% block title %}Block Explorer{% endblock %}</h1>
+
+Welcome to the block explorer. This is a simple web service to view Metaverse block information.<br />
+
+<p>Just append <code>b/</code> and a block number to the URL (for example: <code><a href="/b/1">/b/1</a></code>) to view a block's info at a glance.
+
+<div class="row">
+    <div class="column">{% block block %} {% endblock %}</div>
+    <div class="column">{% block boosts %} {% endblock %}</div>
+</div>
+
+{% endblock %}

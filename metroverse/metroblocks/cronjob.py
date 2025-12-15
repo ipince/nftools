@@ -1,3 +1,5 @@
+import sys
+
 from engine import blockchain
 from engine import data
 from engine import metroverse as mv
@@ -60,5 +62,8 @@ def update_hoods_metadata(refresh_owners=False):
 
 
 if __name__ == "__main__":
-    update_hoods_metadata(refresh_owners=False)
-    # blockchain.refresh_staked_blocks()
+    if len(sys.argv) > 1 and sys.argv[1] == "refresh_owners":
+        update_hoods_metadata(refresh_owners=True)
+    else:
+        blockchain.refresh_staked_blocks()
+

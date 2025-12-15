@@ -39,7 +39,10 @@ def load_json(k):
 
 
 def save_staked(staked, ts):
-    rset("staked", json.dumps(staked))
+    allstaked = [b for k in staked for b in staked[k]]  # flatten
+    allstaked = sorted(allstaked)
+    rset("staked", json.dumps(allstaked))
+    rset("staked_internal", json.dumps(staked))
     rset("staked_ts", ts.isoformat())
 
 

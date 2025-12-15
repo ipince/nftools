@@ -1,0 +1,34 @@
+{% extends 'header.html' %}
+
+{% set page = 'hood' %}
+
+{% block body %}
+<h1>{% block title %}Hood Simulator{% endblock %}</h1>
+
+{% if data["size"] == 0 %}
+The Hood Simulator lets you check which neighborhood boosts you would get if you were to stake a set of blocks.
+Try it out with an example: <a href="/hood/1,2,3">1,2,3</a>.
+{% elif data["size"] > 300 %}
+Please limit your input to 300 blocks.
+{% else %}
+
+<p>Analyzing hood with {{data.size}} block(s): {{', '.join(data.names)}}.
+<p>Your total hood boost is <span style="font-size: 18"><b>{{data.tboost/100}}%</b></span>.
+<p>This hood would produce <b><span style="font-size: 16">{{data.score}}<span></b> MET per day without boosting,
+    and <b><span style="font-size: 16">{{data.boosted_score}}</span></b> MET per day with boosting.</p>
+
+{% if data["size"] > 10 %}
+<p><em>NOTE</em>: Because your hood is larger than 10 blocks, you have a large hood
+multiplier of <b>{{data.lhm/1000}}</b> (calculated as <code>10/number_of_blocks</code>).
+<br/>Please note that you will <b>not</b> be better off splitting your hood into smaller hoods.
+    Try it out and see for yourself :)</p>
+{% endif %}
+
+<div>{{ data.rendered_boosts | safe }}</div>
+
+{{ data.rendered_expansions | safe }}
+
+{{ data.rendered_blocks | safe }}
+
+{% endif %}
+{% endblock %}

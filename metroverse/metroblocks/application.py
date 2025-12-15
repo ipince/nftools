@@ -4,7 +4,7 @@ import redis
 import dotenv
 import os
 
-from flask import Flask, request
+from flask import Flask, request, render_template
 
 import pages
 import cronjob
@@ -13,6 +13,7 @@ from api import api
 
 dotenv.load_dotenv()  # TODO: make localhost easy
 r = redis.Redis(host=os.getenv("REDIS_HOST"))
+# r = redis.Redis()
 
 # EB looks for an 'application' callable by default.
 application = Flask(__name__)
@@ -87,6 +88,17 @@ def refresh_staked_blocks():
 @application.route('/')
 def index():
     return pages.index()
+    # return render_template("index.html")
+
+#
+# @application.route('/faq')
+# def faq():
+#     # return render_template("faq.html")
+#
+#
+# @application.route('/sim')
+# def sim():
+#     return render_template("hood-simulator.html")
 
 
 application.add_url_rule('/b/<block_number>', 'block', pages.block)
